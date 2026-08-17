@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GAM+ — Agencia de Publicidad </title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav-wrap">
+    <div class="container nav">
+      <a class="logo" href="#">GAM+</a>
+      <nav class="nav-links" id="navLinks">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#proyectos">Proyectos</a>
+        <a href="#proceso">Proceso</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+        <button class="btn primary" id="ctaTop">Solicitar asesoramiento</button>
+      </nav>
+      <button class="burger" id="burger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="brand">GAM+</h1>
+          <h2 class="eyebrow">Convertimos ideas en marcas que conectan.</h2>
+          <p>Desarrollamos estrategias de publicidad, contenido y comunicación para emprendimientos y empresas. (PLACEHOLDER)</p>
+          <div class="hero-actions">
+            <a class="btn outline" href="#servicios">Conoce nuestros servicios</a>
+            <a class="btn primary" href="#asesoramiento">Quiero asesoramiento</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <img src="https://i.pinimg.com/1200x/00/9f/b2/009fb2f8fb2d0c1de658461d3dbc93b8.jpg" alt="Foto de agencia o edificio (PLACEHOLDER)">
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section id="servicios" class="section">
+      <div class="container">
+        <h3>Servicios</h3>
+        <p class="lead">Soluciones que ofrecemos para que tu marca conecte y crezca.</p>
+        <div class="cards services-grid">
+          <article class="card">
+            <div class="card-icon">📱</div>
+            <h4>Gestión de redes sociales</h4>
+            <p>Planificación, publicación y community management para aumentar tu alcance.</p>
+            <a class="link" href="#">Conocer más</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">🎨</div>
+            <h4>Branding e identidad visual</h4>
+            <p>Construimos marcas con personalidad y coherencia visual. (PLACEHOLDER)</p>
+            <a class="link" href="#">Conocer más</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">✍️</div>
+            <h4>Creación de contenido</h4>
+            <p>Contenido estratégico para redes y canales digitales.</p>
+            <a class="link" href="#">Conocer más</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">📣</div>
+            <h4>Publicidad digital</h4>
+            <p>Campañas pagas orientadas a resultados y conversión.</p>
+            <a class="link" href="#">Conocer más</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">🧭</div>
+            <h4>Estrategia de marketing</h4>
+            <p>Planificación estratégica para posicionar tu marca.</p>
+            <a class="link" href="#">Conocer más</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">🖊️</div>
+            <h4>Diseño gráfico</h4>
+            <p>Materiales visuales coherentes con la identidad de la marca.</p>
+            <a class="link" href="#">Conocer más</a>
+          </article>
+          <article class="card">
+            <div class="card-icon">🎥</div>
+            <h4>Producción audiovisual</h4>
+            <p>Videos y piezas para redes y campañas publicitarias.</p>
+            <a class="link" href="#">Conocer más</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="section alt">
+      <div class="container">
+        <h3>Proyectos</h3>
+        <p class="lead">Galería de trabajos (imágenes PLACEHOLDER).</p>
+        <div class="filters">
+          <button class="filter active" data-filter="all">Todos</button>
+          <button class="filter" data-filter="branding">Branding</button>
+          <button class="filter" data-filter="redes">Redes sociales</button>
+          <button class="filter" data-filter="publicidad">Publicidad</button>
+          <button class="filter" data-filter="audiovisual">Audiovisual</button>
+          <button class="filter" data-filter="diseno">Diseño</button>
+        </div>
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Repetir cards con categorías (clientes ficticios PLACEHOLDER) -->
+          <article class="project" data-category="branding">
+            <a href="https://i.pinimg.com/1200x/df/92/ac/df92acba554f75fc8548dfa48d08ef7a.jpg" target="_blank" rel="noopener">
+              <img src="https://i.pinimg.com/1200x/df/92/ac/df92acba554f75fc8548dfa48d08ef7a.jpg" alt="Proyecto PLACEHOLDER">
+            </a>
+            <div class="meta">
+              <h4>Campaña para MC </h4>
+              <span class="tag">Branding</span>
+              <p>Cliente: MACDONAL</p>
+            </div>
+          </article>
+          <article class="project" data-category="redes">
+            <a href="https://i.pinimg.com/736x/3c/61/00/3c61006d5c9c707286235a5dbadcbac2.jpg" target="_blank" rel="noopener">
+              <img src="https://i.pinimg.com/736x/3c/61/00/3c61006d5c9c707286235a5dbadcbac2.jpg" alt="Proyecto PLACEHOLDER">
+            </a>
+            <div class="meta">
+              <h4>Campaña Social </h4>
+              <span class="tag">Redes sociales</span>
+              <p>Cliente: Juicet.</p>
+            </div>
+          </article>
+          <article class="project" data-category="publicidad">
+            <a href="https://i.pinimg.com/1200x/0a/b4/49/0ab4499cb9b683aed5b5b0b8b195bd4d.jpg" target="_blank" rel="noopener">
+              <img src="https://i.pinimg.com/1200x/0a/b4/49/0ab4499cb9b683aed5b5b0b8b195bd4d.jpg" alt="Proyecto PLACEHOLDER">
+            </a>
+            <div class="meta">
+              <h4>Lanzamiento Digital </h4>
+              <span class="tag">Publicidad</span>
+              <p>Cliente: COCACOLA</p>
+            </div>
+          </article>
+          <article class="project" data-category="audiovisual">
+            <a href="https://i.pinimg.com/736x/98/60/c6/9860c6bb83096b64093b84b59e57343e.jpg" target="_blank" rel="noopener">
+              <img src="https://i.pinimg.com/736x/98/60/c6/9860c6bb83096b64093b84b59e57343e.jpg" alt="Proyecto PLACEHOLDER">
+            </a>
+            <div class="meta">
+              <h4>Grafica de Marca</h4>
+              <span class="tag">Audiovisual</span>
+              <p>Cliente: MACDONAL</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESO -->
+    <section id="proceso" class="section">
+      <div class="container">
+        <h3>Nuestro proceso</h3>
+        <p class="lead">Cómo trabajamos, explicado en etapas.</p>
+        <div class="process-grid">
+          <div class="step">01<br><strong>Descubrimiento</strong><p>Investigación y briefing.</p></div>
+          <div class="step">02<br><strong>Estrategia</strong><p>Definición de objetivos y KPIs.</p></div>
+          <div class="step">03<br><strong>Concepto</strong><p>Ideas creativas y propuestas.</p></div>
+          <div class="step">04<br><strong>Producción</strong><p>Desarrollo de piezas y contenidos.</p></div>
+          <div class="step">05<br><strong>Revisión</strong><p>Feedback y ajustes.</p></div>
+          <div class="step">06<br><strong>Entrega</strong><p>Entregables finales y reporte.</p></div>
+        </div>
+
+        <div class="project-tracker">
+          <h4>Proyecto: Identidad de marca (PLACEHOLDER)</h4>
+          <div class="tracker">
+            <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70" data-progress="70">
+              <div class="progress-fill"></div>
+            </div>
+            <p>Progreso: <strong id="progressPercent">70%</strong> — Etapa actual: <em>Producción</em></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AREA CLIENTES -->
+    <section id="clientes" class="section alt">
+      <div class="container cta-box">
+        <h3>¿Ya trabajas con GAM+?</h3>
+        <p>Consulta el avance de tu proyecto.</p>
+        <a class="btn outline" href="#">Ver mi proyecto</a>
+      </div>
+    </section>
+
+    <!-- ASESORAMIENTO -->
+    <section id="asesoramiento" class="section">
+      <div class="container">
+        <h3>¿No sabes por dónde empezar?</h3>
+        <p class="lead">Cuéntanos sobre tu proyecto y te ayudaremos a encontrar una estrategia.</p>
+        <form id="adviceForm" class="form-grid" novalidate>
+          <label>Nombre<input type="text" name="name" required></label>
+          <label>Nombre del emprendimiento<input type="text" name="business" required></label>
+          <label>Correo<input type="email" name="email" required></label>
+          <label>Tipo de negocio<input type="text" name="type" required></label>
+          <label>¿Qué necesitas?<select name="need"><option>Asesoramiento inicial</option><option>Gestión de redes</option><option>Branding</option></select></label>
+          <label>Mensaje<textarea name="message" rows="4"></textarea></label>
+          <div class="form-actions">
+            <button class="btn primary" type="submit">Quiero asesoramiento</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- NOSOTROS -->
+    <section id="nosotros" class="section alt">
+      <div class="container">
+        <h3>Nosotros</h3>
+        <p>GAM+ es una agencia de publicidad creativa. Información específica: PLACEHOLDER.</p>
+        <ul class="values">
+          <li>Creatividad</li>
+          <li>Estrategia</li>
+          <li>Organización</li>
+          <li>Comunicación</li>
+          <li>Resultados</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section">
+      <div class="container contact-grid">
+        <div>
+          <h3>Construyamos algo que haga crecer tu marca.</h3>
+          <p>Contáctanos (PLACEHOLDER).</p>
+        </div>
+        <div class="socials">
+          <a class="btn outline" href="https://www.instagram.com/gammas_studios?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer">Instagram </a>
+          <a class="btn outline" href="https://www.tiktok.com/@gammas_studios" target="_blank" rel="noopener noreferrer">Tik Tok </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <small>GAM+ — Agencia de Publicidad </small>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
